@@ -3,6 +3,12 @@
 Godot 4.7.2 / GDScript port of the HTML5 game in `../ergo-test/`.
 Mechanics, timings, and layout are ported 1:1 from `game.js`.
 
+![Gameplay: Pip walks the bridged path](screenshots/02-gameplay.png)
+
+| Intro | Mid-walk | Level complete |
+| --- | --- | --- |
+| ![Intro card](screenshots/01-intro.png) | ![Gameplay](screenshots/02-gameplay.png) | ![Win overlay](screenshots/03-win.png) |
+
 ## Run
 
 Open the folder in Godot 4.7.2 and press F5, or run:
@@ -33,3 +39,5 @@ exits with code 0 on success.
 - `game_view.gd` — scaled 480x272 game viewport inside the frame
 - `next_preview.gd` — the "next piece" mini preview
 - `test_scene.gd` / `test_scene.tscn` — headless logic test
+- `screenshot_scene.gd` / `screenshot_scene.tscn` — renders the three README screenshots
+- `screenshots/` — the README images (regenerate with the screenshot scene)
